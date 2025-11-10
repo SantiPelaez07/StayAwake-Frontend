@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  width: 100%;
+  height: 100vh;
+  background-color: #0b0f18;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+
+.device {
+  width: 100%;
+  height: 40vh;
+  display: flex;
+  position: relative;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.deviceId {
+  text-align: center;
+}
+
+
+.deviceId h1  {
+  color: #29b6f6;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.deviceId p {
+  margin: 8px 0 0;
+  color: #aaa;
+  font-size: 13px;
+  margin-bottom: 40px;
+}
+
+.deviceId span {
+  color: #0e7eb4;
+}
+
+
+.cards-container {
+  width: 90%;
+  display: flex;
+  justify-content: space-around;
+  margin-top: auto 0;
+}
+

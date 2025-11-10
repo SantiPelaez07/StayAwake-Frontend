@@ -1,0 +1,98 @@
+.card {
+  background-color: #10141f;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.red {
+  border: 1px solid #ff5252;
+}
+
+.blue {
+  border: 1px solid #42a5f5;
+}
+
+.cyan {
+  border: 1px solid #00bcd4;
+}
+
+.danger {
+  color: #ff5252;
+  font-weight: 600;
+}
+
+.success {
+  color: #4caf50;
+  font-weight: 600;
+}
+
+.warning {
+  color: #ffca28;
+  font-weight: 600;
+}
+
+/* Estilos compartidos en las tres tarjetas */
+
+.cardVisual,
+.cardVital,
+.cardMovement {
+    width: 350px;
+    max-height: 250px;
+    border: 1px solid #1c212b;
+    border-radius: 10px;
+    padding: 10px 30px;
+    background-color: #131820;
+    font-size: 1rem;
+}
+
+.visualTitle,
+.vitalTitle,
+.movementTitle {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    margin: 10px 0;
+}
+
+.visualTitle h2,
+.vitalTitle h2,
+.movementTitle h2 {
+font-size: 1rem;
+}
+
+.datesVisuals,
+.datesVitals,
+.datesMovements {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 10PX;
+}
+
+.visualTitle i,
+.vitalTitle i,
+.movementTitle i {
+    margin: 0 20px 0 0;
+    font-size: 20px;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: #113145;
+    color: #0e7eb4;
+}
+
+
+
+.details {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+    margin: 15px 0;
+}
