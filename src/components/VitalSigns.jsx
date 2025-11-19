@@ -1,7 +1,9 @@
 import React from "react";
 import "./Card.css";
+import { useSensor } from "../hooks/Sensor";
 
 function VitalSigns() {
+    const sensor = useSensor();
 
   return (
     <div className="cardVital">
@@ -11,7 +13,7 @@ function VitalSigns() {
       </div>
       <div className="datesVitals">
         <div className="details">
-          <p>Frecuencia Cardíaca: </p><span className="warning">58 BPM</span>
+          <p>Frecuencia Cardíaca: </p><span className="warning">{ sensor.bpm } BPM</span>
 
         </div>
         <div className="details">
@@ -19,7 +21,7 @@ function VitalSigns() {
 
         </div>
         <div className="details">
-          <p>Temperatura: </p><span className="success">36.3 °C</span>
+          <p>Temperatura: </p><span className="success">{ sensor.temperatura } °C</span>
 
         </div>
       </div>

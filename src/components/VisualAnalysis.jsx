@@ -1,17 +1,22 @@
 import React from "react";
 import "./Card.css";
+import { useData} from "../hooks/UseData";
 
 
 function VisualAnalysis() {
+    const data = useData();
+
+    if(!data) return <p>Cargando...</p>;
+
   return (
     <div className="cardVisual">
       <div className="visualTitle">
-        <i class='bxrds  bx-eye-alt'></i> 
+        <i class='bxrds  bx-eye-alt'></i>  
         <h2>Análisis Visual</h2>
       </div>
       <div className="datesVisuals">
         <div className="details">
-          <p>Ojos Abiertos: </p><span className="danger">12%</span>
+          <p>Ojos Abiertos: </p><span className="danger">{ data.contadores.parpadeos_largos }%</span>
 
         </div>
         <div className="details">
@@ -19,7 +24,7 @@ function VisualAnalysis() {
 
         </div>
         <div className="details">
-          <p>Bostezo Detectado: </p><span className="success">NO</span>
+          <p>Bostezos Detectados: </p><span className="success">{ data.contadores.bostezos }</span>
 
         </div>
       </div>

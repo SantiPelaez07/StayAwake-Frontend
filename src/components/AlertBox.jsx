@@ -1,13 +1,20 @@
 import React from "react";
-import "./AlertBox.css";
+import "./AlertBox.css"; 
+import { useSensor } from "../hooks/Sensor";
+import { getAlert } from "../helpers/GetAlert"
 
 function AlertBox() {
+  const sensor = useSensor();
+  const { alerta, clase } = getAlert( sensor );
+
+  if(!sensor || !sensor.alerta) {
+    return <p>Cargando registros...</p>; // No mostrar nada si no hay alerta
+  }
+
   return (
-    <div className="alert-box">
-      <h2>⚠️ ALERTA DE SEGURIDAD ⚠️</h2>
-      <span className="small-text">
-       Se recomienda tomar un descanso
-      </span>
+
+    <div className={`alert-box ${clase}`}>
+      <p>{alerta}</p>
     </div>
   );
 }

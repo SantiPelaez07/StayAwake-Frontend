@@ -9,7 +9,7 @@ function FusionScore() {
           <circle className="ring-bg" cx="80" cy="80" r="70" />
           <circle className="ring-progress" cx="80" cy="80" r="70" />
         </svg>
-        <span className="score">72</span>
+        <span className="score">72%</span>
       </div>
       <button className="alert-btn">⚠️ ALERTA DETECTADA</button>
     </div>
